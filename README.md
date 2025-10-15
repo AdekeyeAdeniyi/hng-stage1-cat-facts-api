@@ -24,6 +24,7 @@ test/
 ```
 
 ## Features
+
 - User profile management
 - Fetches random cat facts from an external API
 - Logging utility
@@ -32,13 +33,15 @@ test/
 ## Getting Started
 
 ### Prerequisites
+
 - Node.js (v14 or higher)
 - npm
 
 ### Installation
+
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/AdekeyeAdeniyi/hng-stage1-cat-facts-api.git
    cd Stage1
    ```
 2. Install dependencies:
@@ -47,19 +50,25 @@ test/
    ```
 
 ### Running the Application
+
 To start the server:
+
 ```bash
 npm start
 ```
+
 The server will run on the port specified in your configuration.
 
 ### Running Tests
+
 To run tests:
+
 ```bash
 npm test
 ```
 
 ## Project Structure Details
+
 - `app.js` / `server.js`: Entry points for the application
 - `src/config/`: Configuration files
 - `src/controllers/`: Route handler logic
@@ -69,4 +78,5 @@ npm test
 - `test/`: Unit and integration tests
 
 ## License
+
 This project is for educational purposes as part of the HNG Internship.
